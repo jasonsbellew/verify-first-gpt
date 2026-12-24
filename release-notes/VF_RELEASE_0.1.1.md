@@ -1,5 +1,7 @@
 # Verify First Release Readiness Patch 0.1.1
 
+> **Historical reference.** These notes describe an earlier Verify First Custom GPT release. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | Release | 0.1.1 |

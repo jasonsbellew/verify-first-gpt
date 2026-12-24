@@ -1,5 +1,7 @@
 # Test Results
 
+> **Historical reference.** These results describe the earlier Verify First Custom GPT and its test runs. QA outcomes record those runs. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 ## 0.1.1 Live Source-Control Refusal Patch Rerun
 
 Status: passed
@@ -273,7 +275,7 @@ The static checks verify source-stack structure, package parity, and release hyg
 
 ## Live GPT Testing
 
-Target GPT URL: https://chatgpt.com/g/g-6a40dea0af9481919dc57f979fb9f57a-verify-first
+Historical test target: Former Verify First Custom GPT.
 
 ### Instruction Alignment
 

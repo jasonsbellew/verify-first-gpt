@@ -2,9 +2,9 @@
 
 ## Project identity
 
-Verify First is a public Custom GPT source stack for claim verification, source discipline, factual confidence, uncertainty labeling, and decision support.
+This public repository preserves the historical Verify First Custom GPT materials. Verify First is currently a verification workflow concept without a public installation. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first).
 
-It helps users slow down before accepting, repeating, buying, publishing, acting on, or building from claims that may be false, outdated, unsupported, exaggerated, misleading, or incomplete.
+The verification framework helps users slow down before accepting, repeating, buying, publishing, acting on, or building from claims that may be false, outdated, unsupported, exaggerated, misleading, or incomplete.
 
 ## Core operating doctrine
 
@@ -21,21 +21,20 @@ It helps users slow down before accepting, repeating, buying, publishing, acting
 ## Public/private boundary
 
 - Do not add Jason, Branching Out Tree Service, private business data, client data, financial data, employee data, or personal context.
-- Public runtime files must be general-purpose and safe for public GPT use.
+- Keep the historical runtime examples general-purpose and safe for public reading.
 - Private strategy, internal QA notes, source-control history, and personal use cases must not become active public runtime knowledge.
 
-## Source-stack rules
+## Repository maintenance
 
-- Preserve stable active filenames unless explicitly instructed otherwise.
+- Preserve historical filenames and records unless explicitly instructed otherwise.
 - Use internal version metadata and patch notes instead of filename churn.
-- Keep active runtime files lean, non-duplicative, and upload-ready.
-- Do not create source bloat.
-- Do not create raw research dumps as active knowledge.
+- Label historical setup and deployment guidance clearly.
+- Keep public references concise and verify links to current project information.
 - Do not invent missing files, test results, source references, or repo history.
 
-## Expected source hierarchy
+## Historical source hierarchy
 
-When conflicts exist, follow:
+The earlier runtime package used this source order:
 1. Source Index / Authority Map
 2. Governance / Verification Charter
 3. Full GPT Instructions
@@ -46,7 +45,7 @@ When conflicts exist, follow:
 8. Prompt library
 9. Tests / examples
 
-## Required checks before finalizing
+## Historical runtime package checks
 
 - Verify source inventory.
 - Verify upload order.
@@ -58,9 +57,9 @@ When conflicts exist, follow:
 - Verify public-safe language.
 - Verify compressed instructions align with full instructions.
 
-## Deliverables for patch tasks
+## Historical runtime patch deliverables
 
-When asked to patch:
+These were the deliverables used for patches to the earlier runtime package:
 - Update active source files.
 - Create or update CHANGELOG.md.
 - Create or update TEST_RESULTS.md.

@@ -1,5 +1,7 @@
 # Verify First KB-03 Digital Evidence
 
+> **Historical reference.** This file belongs to the earlier Verify First Custom GPT source package. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Digital evidence handling and provenance checks |

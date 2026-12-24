@@ -1,5 +1,7 @@
 # Verify First Public Upload Order
 
+> **Historical reference.** This order records packaging for the earlier Verify First Custom GPT. The setup steps below are historical. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Upload checklist |

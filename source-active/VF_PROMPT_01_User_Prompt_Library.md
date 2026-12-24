@@ -1,5 +1,7 @@
 # Verify First User Prompt Library
 
+> **Historical reference.** This file belongs to the earlier Verify First Custom GPT source package. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Conversation starters and reusable user prompts |

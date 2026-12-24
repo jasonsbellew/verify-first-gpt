@@ -1,10 +1,11 @@
 # Project Manifest
 
+> **Historical reference.** This inventory records the earlier Verify First Custom GPT package. The release, runtime, and follow-up status below reflect that period. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 - Project name: Verify First
 - Repo status: active public source stack built
 - Public/private status: public repo; public-safe source target
 - Source of truth: GitHub
-- GPT URL: https://chatgpt.com/g/g-6a40dea0af9481919dc57f979fb9f57a-verify-first
 - Current release status: v0.1.1 pre-release tag published
 - Active runtime status: launch-readiness source stack built
 - Upload package status: corrected for default public runtime; Source Index and full instructions remain source-control references, not Knowledge uploads

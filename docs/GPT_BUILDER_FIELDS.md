@@ -1,12 +1,14 @@
 # Verify First GPT Builder Fields
 
+> **Historical reference.** This guide records the Builder configuration for the earlier Verify First Custom GPT. The setup steps below are historical. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Public GPT profile, store profile, and deployment helper |
 | Runtime placement | Reference only; do not upload as runtime knowledge |
 | Version | 0.1.1 |
 | Updated | 2026-07-05 |
-| GPT URL | https://chatgpt.com/g/g-6a40dea0af9481919dc57f979fb9f57a-verify-first |
+| Historical access | Former public beta |
 
 ## Name
 

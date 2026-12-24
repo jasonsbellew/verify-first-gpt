@@ -1,5 +1,7 @@
 # Changelog
 
+> **Historical reference.** These entries record changes to the earlier Verify First Custom GPT. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 ## 0.1.1 Live Source-Control Refusal Patch - 2026-07-05
 
 - Removed source-control files from active live GPT Knowledge: Source Index / Authority Map and Full GPT Instructions.

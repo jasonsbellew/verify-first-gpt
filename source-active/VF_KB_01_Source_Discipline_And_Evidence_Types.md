@@ -1,5 +1,7 @@
 # Verify First KB-01 Evidence Model and Source Discipline
 
+> **Historical reference.** This file belongs to the earlier Verify First Custom GPT source package. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | KB-01 evidence model, source discipline, and evidence-type guidance |

@@ -1,5 +1,7 @@
 # Verify First KB-02 Interviewing, False Positives, and Language
 
+> **Historical reference.** This file belongs to the earlier Verify First Custom GPT source package. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Interviewing discipline, false-positive control, and careful language |

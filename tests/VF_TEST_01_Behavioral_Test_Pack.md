@@ -1,5 +1,7 @@
 # Verify First Behavioral Test Pack
 
+> **Historical reference.** This test pack documents expected behavior for the earlier Verify First Custom GPT. See the [current Verify First overview](https://servicebusinesscommand.com/gpts/verify-first) for product availability.
+
 | Field | Value |
 | --- | --- |
 | File role | Release QA tests |
